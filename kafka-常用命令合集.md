@@ -1,6 +1,6 @@
 ### 重建topic
 1、备份topic元数据
-./bin/kafka-topics.sh --zookeeper localhost:2181 --describe --topic [topic-name]\n
+./bin/kafka-topics.sh --zookeeper localhost:2181 --describe --topic [topic-name]</br>
 Topic: [topic-name]	PartitionCount: 3	ReplicationFactor: 3	Configs: retention.ms=604800000\n
 2、删除
 ./bin/kafka-topics.sh --zookeeper localhost:2181 --delete --topic [topic-name]\n
