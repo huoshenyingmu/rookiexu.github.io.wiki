@@ -95,3 +95,15 @@ bytes_total    总数据量(GB) \
 
 4、查看集群状态 \
 GET /_cluster/health \
+
+## 给有索引白名单es集群添加白名单索引
+1、查看已有白名单索引 \
+GET /_cluster/settings?include_defaults=true&filter_path=persistent.action.auto_create_index \
+
+2、复制已有的内容，在添加要添加的内容 \
+PUT /_cluster/settings \
+{ \
+  "persistent": { \
+    "action.auto_create_index": "inde-2*,inde-3*,inde4*" \
+  } \
+} \
