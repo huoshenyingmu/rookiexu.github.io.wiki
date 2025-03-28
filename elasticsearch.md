@@ -1,4 +1,4 @@
-## 通过快照的方式迁移索引数据（没有实时要求，对数据要求不高的，可以用这个方式）
+## 1、通过快照的方式迁移索引数据（没有实时要求，对数据要求不高的，可以用这个方式）
 1、两边都要做的操作 \
 #源集群配置repo： \
 PUT _snapshot/s3_repository \
@@ -96,7 +96,7 @@ bytes_total    总数据量(GB) \
 4、查看集群状态 \
 GET /_cluster/health \
 
-## 给有索引白名单es集群添加白名单索引
+## 2、给有索引白名单es集群添加白名单索引
 1、查看已有白名单索引 \
 GET /_cluster/settings?include_defaults=true&filter_path=persistent.action.auto_create_index \
 
